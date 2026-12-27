@@ -1,16 +1,25 @@
 name: vidora
-description: Arabic video link organizer and downloader starter app.
+description: VIDORA Arabic media link manager and direct media downloader.
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.0+2
+
 environment:
   sdk: '>=3.3.0 <4.0.0'
+
 dependencies:
   flutter:
     sdk: flutter
+  dio: ^5.7.0
+  path_provider: ^2.1.5
   url_launcher: ^6.3.1
+  shared_preferences: ^2.3.3
+  open_filex: ^4.6.0
+  video_player: ^2.9.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+
 flutter:
   uses-material-design: true
